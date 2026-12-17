@@ -1,5 +1,13 @@
 # Decentralized Federated Learning (DFL) Benchmarking
 
+> **What:** Decentralised (peer-to-peer) federated learning on 2 NVIDIA Jetson Orin Nano boards: local training, weights exchanged over TCP, asynchronous averaging.
+>
+> **Result:** ResNet-18 reached about 89% peak accuracy across 2 boards; its sync time was about 4.6x ShuffleNet's. 4 CNNs compared on latency, bandwidth and energy.
+>
+> **Run:** see "Usage" below; run the benchmark script on each board.
+>
+> **Context:** Undergraduate lab project in edge AI, Dept. of EEE, BITS Pilani, Jan to May 2026.
+
 ## Overview
 This repository contains the codebase for benchmarking various neural network architectures in a Decentralized Federated Learning (DFL) setup. Unlike traditional centralized federated learning, this approach utilizes a peer-to-peer decentralized architecture where nodes directly communicate and average their model weights with each other. 
 
